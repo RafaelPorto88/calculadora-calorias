@@ -24,11 +24,11 @@ function calcular() {
   let caloriasFinais = gastoDiario;
 
   if (objetivo === "emagrecimento") {
-    caloriasFinais -= 400;
+    caloriasFinais -= 700;
   }
 
   if (objetivo === "hipertrofia") {
-    caloriasFinais += 300;
+    caloriasFinais += 500;
   }
 
   const alturaMetros = altura / 100;
@@ -41,7 +41,7 @@ function calcular() {
   else if (imc < 30) classificacaoIMC = "Sobrepeso";
   else classificacaoIMC = "Obesidade";
 
-  const proteina = peso * 2;
+  const proteina = peso * 1.6;
   const gordura = peso * 0.8;
   const caloriasProteina = proteina * 4;
   const caloriasGordura = gordura * 9;
